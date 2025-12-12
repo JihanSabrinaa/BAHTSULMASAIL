@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "email": "admin@baytalmasail.com",
+    "name": "Administrator",
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "avatar": null,
+    "bio": "Administrator sistem Bayt al-Masail"
+  },
+  {
+    "id": 2,
+    "email": "moderator@baytalmasail.com",
+    "name": "Moderator",
+    "role": "moderator",
+    "createdAt": "2024-01-01T00:00:00.000Z",
+    "avatar": null,
+    "bio": "Moderator konten Bayt al-Masail"
+  }
+]

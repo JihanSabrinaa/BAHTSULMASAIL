@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Hukum Sholat di Tempat Kerja",
+    "description": "Bagaimana hukum melaksanakan sholat wajib di tempat kerja ketika waktu sholat tiba?",
+    "author": "Ahmad",
+    "authorId": 2,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "summary": "Pertanyaan tentang pelaksanaan sholat wajib di lingkungan kerja",
+    "category": "ibadah",
+    "tags": ["sholat", "tempat-kerja", "wajib"],
+    "status": "open",
+    "views": 125,
+    "votes": 8,
+    "bookmarks": [],
+    "bestAnswerId": null
+  },
+  {
+    "id": 2,
+    "title": "Zakat untuk Cryptocurrency",
+    "description": "Apakah cryptocurrency seperti Bitcoin dan Ethereum wajib dizakati? Bagaimana cara menghitungnya?",
+    "author": "Fatimah",
+    "authorId": 3,
+    "createdAt": "2024-01-14T14:20:00.000Z",
+    "summary": "Pembahasan tentang kewajiban zakat untuk mata uang digital",
+    "category": "muamalah",
+    "tags": ["zakat", "cryptocurrency", "bitcoin"],
+    "status": "open",
+    "views": 89,
+    "votes": 12,
+    "bookmarks": [],
+    "bestAnswerId": null
+  }
+]

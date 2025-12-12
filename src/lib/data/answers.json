@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "questionId": 1,
+    "content": "Berdasarkan pandangan ulama, sholat di tempat kerja diperbolehkan selama memenuhi syarat-syarat sholat yang sah.",
+    "author": "Ustadz Budi",
+    "authorId": 1,
+    "createdAt": "2024-01-15T11:00:00.000Z",
+    "votes": 15,
+    "comments": [],
+    "status": "approved",
+    "isBest": false
+  },
+  {
+    "id": 2,
+    "questionId": 1,
+    "content": "Sebaiknya tetap menghadap kiblat dan memastikan tempat sholat bersih dari najis.",
+    "author": "Ustadzah Siti",
+    "authorId": 2,
+    "createdAt": "2024-01-15T12:15:00.000Z",
+    "votes": 8,
+    "comments": [],
+    "status": "approved",
+    "isBest": false
+  },
+  {
+    "id": 3,
+    "questionId": 2,
+    "content": "Menurut beberapa ulama kontemporer, cryptocurrency dapat dikategorikan sebagai harta yang wajib dizakati jika telah mencapai nishab.",
+    "author": "Dr. Abdullah",
+    "authorId": 1,
+    "createdAt": "2024-01-14T15:30:00.000Z",
+    "votes": 22,
+    "comments": [],
+    "status": "approved",
+    "isBest": true
+  }
+]

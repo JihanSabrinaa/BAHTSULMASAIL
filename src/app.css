@@ -1,0 +1,110 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-primary: #1E40AF; /* Dark Blue (Primary) */
+  --color-primary-light: #60A5FA; /* Light Blue (Secondary) */
+  --color-primary-dark: #1E3A8A; /* Darker Blue (Accent) */
+  --color-secondary: #F59E0B; /* Gold (Accent) */
+  --color-secondary-light: #FCD34D; /* Light Gold */
+  --color-secondary-dark: #B45309; /* Dark Gold */
+  
+  /* Background colors */
+  --color-bg-primary: #FFFFFF;
+  --color-bg-secondary: #F9FAFB;
+  --color-bg-accent: #EFF6FF;
+  
+  /* Text colors */
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #4B5563;
+  --color-text-accent: #1E40AF;
+  --color-text-light: #9CA3AF;
+  
+  /* Border colors */
+  --color-border-primary: #E5E7EB;
+  --color-border-secondary: #D1D5DB;
+  --color-border-accent: #1E40AF;
+  
+  /* Button colors */
+  --color-btn-primary: #1E40AF;
+  --color-btn-primary-hover: #1E3A8A;
+  --color-btn-primary-text: #FFFFFF;
+  --color-btn-secondary: #F9FAFB;
+  --color-btn-secondary-hover: #F3F4F6;
+  --color-btn-secondary-text: #1F2937;
+  --color-btn-accent: #F59E0B;
+  --color-btn-accent-hover: #B45309;
+  --color-btn-accent-text: #FFFFFF;
+  
+  /* Focus ring */
+  --color-focus-ring: #60A5FA;
+}
+
+/* Custom utility classes */
+@utility btn-primary {
+  @apply bg-primary text-white font-medium rounded-lg px-4 py-2 transition-colors duration-200 hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-focus-ring;
+}
+
+@utility btn-secondary {
+  @apply bg-btn-secondary text-btn-secondary-text border border-border-secondary font-medium rounded-lg px-4 py-2 transition-colors duration-200 hover:bg-btn-secondary-hover focus:outline-none focus:ring-2 focus:ring-focus-ring;
+}
+
+@utility btn-accent {
+  @apply bg-btn-accent text-btn-accent-text font-medium rounded-lg px-4 py-2 transition-colors duration-200 hover:bg-btn-accent-hover focus:outline-none focus:ring-2 focus:ring-focus-ring;
+}
+
+@utility bg-primary {
+  @apply bg-bg-primary;
+}
+
+@utility bg-secondary {
+  @apply bg-bg-secondary;
+}
+
+@utility bg-accent {
+  @apply bg-bg-accent;
+}
+
+@utility text-primary {
+  @apply text-text-primary;
+}
+
+@utility text-secondary {
+  @apply text-text-secondary;
+}
+
+@utility text-accent {
+  @apply text-text-accent;
+}
+
+@utility border-primary {
+  @apply border-border-primary;
+}
+
+@utility border-secondary {
+  @apply border-border-secondary;
+}
+
+@utility border-accent {
+  @apply border-border-accent;
+}
+
+/* Arabic font */
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 400;
+  src: url('https://fonts.googleapis.com/earlyaccess/amiri/v1/Amiri-Regular.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Amiri';
+  font-style: normal;
+  font-weight: 700;
+  src: url('https://fonts.googleapis.com/earlyaccess/amiri/v1/Amiri-Bold.ttf') format('truetype');
+}
+
+.font-arabic {
+  font-family: 'Amiri', 'Scheherazade', 'Arial', sans-serif;
+  line-height: 2.5;
+  text-align: right;
+}
